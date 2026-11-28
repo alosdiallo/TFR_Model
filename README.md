@@ -100,6 +100,20 @@ Exact package versions, session info, and random seeds are recorded in the accom
 
 This work was supported by the National Institute of Allergy and Infectious Diseases (NIAID) under grant **R01AI153124**.
 
+Authors
+--------------------
+	Alos Diallo - Department of Immunology, Harvard Medical School
+	Cecilia B Cavazzoni - Transplantation Research Center, Renal Division, Brigham and Women's Hospital
+  	Jiaoyuan E Sun - Department of Immunology, Harvard Medical School
+  	Peter T Sage2 - Transplantation Research Center, Renal Division, Brigham and Women's Hospital
+	
+  	
+Copyright © 2021 the President and Fellows of Harvard College.
+ 
+<img align="left" src="https://github.com/alosdiallo/HMS_Immunology_RNASeq/blob/master/Blavatnikimmunology.jpg">
+<img align="left" src="https://github.com/alosdiallo/TFR_Model/blob/main/github_docs/bwh-logo.svg" width="300" height="100"> <br/>
+
+
 ## License
 
 This code is released under the MIT License (see `LICENSE`). Underlying public datasets remain governed by their original repository licenses and data-use agreements.
